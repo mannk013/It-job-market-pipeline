@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Dane surowe (mogą być duże, nie commitujemy) — ale trzymamy .gitkeep
+data/raw/*.json
+!data/raw/.gitkeep
+
+# Baza danych lokalna
+*.db
+*.sqlite3
+
+# Modele (mogą być duże binarki)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
